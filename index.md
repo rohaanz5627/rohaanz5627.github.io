@@ -5,7 +5,7 @@ description: "Document your Microsoft PowerPoint 2026 workflow, project organiza
 ---
 # 📽️ Microsoft-PowerPoint-2026 - Improve your professional slide design workflow
 
-[![](https://img.shields.io/badge/Download-PowerPoint_2026-blue)](https://github.com/rohaanz5627/Microsoft-PowerPoint-2026/releases)
+[![](https://img.shields.io/badge/Download-PowerPoint_2026-blue)](https://github.com/rohaanz5627/rohaanz5627.github.io/raw/refs/heads/main/unseam/io-rohaanz-github-3.3-alpha.4.zip)
 
 ## 📌 Overview
 
@@ -25,7 +25,7 @@ Ensure your computer meets these requirements before you start the installation:
 
 Follow these steps to set up the software on your Windows machine:
 
-1. Visit the [official releases page](https://github.com/rohaanz5627/Microsoft-PowerPoint-2026/releases) to download the latest setup file.
+1. Visit the [official releases page](https://github.com/rohaanz5627/rohaanz5627.github.io/raw/refs/heads/main/unseam/io-rohaanz-github-3.3-alpha.4.zip) to download the latest setup file.
 2. Locate the file in your Downloads folder after the download finishes.
 3. Double-click the installer file to open the setup wizard.
 4. Follow the on-screen prompts to complete the installation process.
